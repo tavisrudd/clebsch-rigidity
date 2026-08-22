@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "d1449be3caefdefb5b45070c004bc97d8e4dfcb9570e096ea6677f86bd13ad6f",
+      "sha256": "5fa3213cb7889ffa387fb7a3f4a3258799d4c165237f1557b6590a35c748e90b",
       "source_blob": null
     },
     {
-      "bytes": 4224,
+      "bytes": 4227,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "2d53863acb9a5ab7f5bbdbf1713fa06fa429f063bc15e14d8b60614e406f0067",
-      "source_blob": "203ec68ce346df3d2e764275b4fd6bdb918451dd"
+      "sha256": "71d24f226e8936c835f838c80a5d98726aac6c1c27f8633d3d4add89ce2527d4",
+      "source_blob": "5f99d37d75caf217acce1095bf90af8bfee2a360"
     },
     {
       "bytes": 34616,
@@ -165,22 +165,22 @@
       "source_blob": "e6ae20cd4ba49c40470f443b73d3756a35c870be"
     },
     {
-      "bytes": 216997,
+      "bytes": 216983,
       "mode": "100644",
       "path": "clebsch_rigidity.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "0947e5447055047161c8c78a31fc9a1c3e26437ff90254b28f8898179a4c9621",
-      "source_blob": "fd89440914adc249bb3caa5afa75e657fca3d716"
+      "sha256": "6acd40b4a74d0e7bbbf4940195f7d8ba1f2f889614ee2f348df4c1b866983b2f",
+      "source_blob": "1bcc6065f867d646df19c3f5295aba8dd9d5a243"
     },
     {
-      "bytes": 103301,
+      "bytes": 103320,
       "mode": "100644",
       "path": "clebsch_rigidity.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "f482988d5d8c87ce78481e68d4dcd7683fce0c351df60a0997aa78c89dd5f3d8",
-      "source_blob": "135a2ba47ca70825fb88efa6ab86728ffa317c0a"
+      "sha256": "a733b0787b4511b7185176ef0e99ae03e1ff5aa6bcdfdbef0db2daea4bd197d0",
+      "source_blob": "9774fa991559e143caa584cb0541ff044e705eb0"
     },
     {
       "bytes": 138835,
@@ -567,5 +567,5 @@
   "repository": "clebsch-rigidity",
   "repository_map_sha256": "b58ac61c524b0f923124defdf01266eb9de73b50c8df8500e886e53fbfa37dfc",
   "schema_version": 1,
-  "source_commit": "f989b3d6f9c9386062832ed3604e5914f67ea621"
+  "source_commit": "bc2aae4ba88d210b39e5d4d7e08e3e21287958bb"
 }

@@ -1,6 +1,6 @@
 # Export provenance
 
-- Source snapshot commit: `f989b3d6f9c9386062832ed3604e5914f67ea621`
+- Source snapshot commit: `bc2aae4ba88d210b39e5d4d7e08e3e21287958bb`
 - Repository identity: `tavisrudd/clebsch-rigidity`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes and source blob identities are recorded in `export-manifest.json`.
