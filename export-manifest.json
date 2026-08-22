@@ -13,13 +13,13 @@
       "source_blob": null
     },
     {
-      "bytes": 1548,
+      "bytes": 1552,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "67272c12713d86e46c3009f2eb60b9200efdfe787ccce0976107eb489e1f8dd2",
-      "source_blob": "3dbcc887dd40327413b540eacd4f820e53bb810a"
+      "sha256": "2e7282027ac27c826cf723fd3089bbb1781d697013f8f7cadc50f7d39e5ad5c0",
+      "source_blob": "87be5057965be20d5bcd4fad6ce983ed918ac831"
     },
     {
       "bytes": 1285,
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "305ebbc74569f30ed4aa02c7dcf678bc57bc30f584fa649d19bba70dc9e40fd8",
+      "sha256": "d1449be3caefdefb5b45070c004bc97d8e4dfcb9570e096ea6677f86bd13ad6f",
       "source_blob": null
     },
     {
-      "bytes": 4097,
+      "bytes": 4224,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "b9c83c708e56fb450c751ff4827265446e65dedc78736e501f0f6254c80f3d0b",
-      "source_blob": "b365ebe7c4955642e6e4e2a4a5dd168513504073"
+      "sha256": "2d53863acb9a5ab7f5bbdbf1713fa06fa429f063bc15e14d8b60614e406f0067",
+      "source_blob": "203ec68ce346df3d2e764275b4fd6bdb918451dd"
     },
     {
       "bytes": 34616,
@@ -165,40 +165,40 @@
       "source_blob": "e6ae20cd4ba49c40470f443b73d3756a35c870be"
     },
     {
-      "bytes": 216074,
+      "bytes": 216997,
       "mode": "100644",
       "path": "clebsch_rigidity.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "8b36f916213c810472988cdc26cadb1c3354164fbe7d2279dcdffdc80806e5ee",
-      "source_blob": "074ce131fee33d04ff3fe004fc4fbd9fd7e4e97b"
+      "sha256": "0947e5447055047161c8c78a31fc9a1c3e26437ff90254b28f8898179a4c9621",
+      "source_blob": "fd89440914adc249bb3caa5afa75e657fca3d716"
     },
     {
-      "bytes": 102823,
+      "bytes": 103301,
       "mode": "100644",
       "path": "clebsch_rigidity.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "60573c3f03c4df94a1115071a0a9ffb635b92afc2e79e10fdf8edf8fc238d4be",
-      "source_blob": "7a22d878e7f75b78b3977afbf209cac76606d0c8"
+      "sha256": "f482988d5d8c87ce78481e68d4dcd7683fce0c351df60a0997aa78c89dd5f3d8",
+      "source_blob": "135a2ba47ca70825fb88efa6ab86728ffa317c0a"
     },
     {
-      "bytes": 138815,
+      "bytes": 138835,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "db06e29a8257ad327f560f3115cc8da8d59c33452902d9fd57ec6323d0b0ca0a",
-      "source_blob": "2c63215a9713242122a4c27691e0a2f93f2ad520"
+      "sha256": "25b6ea10fedd0b681f4cb31fd36504dd7467af92d1652f1926932d3739b44afe",
+      "source_blob": "6d0f252e18873f3a58c027fcc5f74c96a78fa549"
     },
     {
-      "bytes": 46018,
+      "bytes": 45998,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "dabd24cd42aa7abbc55d1410b90ac311e51b6fdfdcd2082f7d9f98d57d8582f9",
-      "source_blob": "a7977c9b38927a00df467004a18c6d934e006805"
+      "sha256": "eaba8a68ba9e0438e01cd6584ec6bd3d4e0c4955462c7198e8bf8ae096b91e73",
+      "source_blob": "199caf0baba3539c8d5630be01eef885bb654929"
     },
     {
       "bytes": 567,
@@ -219,13 +219,13 @@
       "source_blob": "6a81bc49358afbe664f1c28a2c6ec799ce4623c2"
     },
     {
-      "bytes": 6805,
+      "bytes": 6778,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "07bb0c20d2056d3eeae294b1ff798f39b0b9e576af72cd520bec5be2ebb873be",
-      "source_blob": "47c6a7293889f3a11ce7fd11cf03d5ce739b0c46"
+      "sha256": "9376731f3f04dd89d76bd878b5c434271edbfa31bba304a8e136a012c71bc79d",
+      "source_blob": "9dcf002ca4a908d58fbed294bad941390efeb978"
     },
     {
       "bytes": 21221,
@@ -237,13 +237,13 @@
       "source_blob": "59622356ce30a0205c0d934a41668441aa808b83"
     },
     {
-      "bytes": 53615,
+      "bytes": 53616,
       "mode": "100644",
       "path": "verification/build_trust_manifest.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "37a6322446ce24afbc913eb19bcdf00fd25d7d599fca8ce78f5a7fe141405e2e",
-      "source_blob": "26cb96fafea6a269327be1c49a2b234d5b1693ba"
+      "sha256": "0ec1707b8ba600f0fa675243df1c150027d55268609b0bf97df78a0f3b971173",
+      "source_blob": "16d1c86b1cc34f08b6d153d127613dcb3d224a01"
     },
     {
       "bytes": 4386,
@@ -368,8 +368,8 @@
       "path": "verification/extract_statement_identity.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "bcbcbfad393623b9eade58e8ebacf236f186f2461b6fd00b5f292955c511b185",
-      "source_blob": "a7858bdcdcad46c65bf77a5aeebd35f5725ebee9"
+      "sha256": "7508e65c942fd40b30bd0d2578af69af907eee7ea9e55dac0e64d4fca3d77f5a",
+      "source_blob": "2382e10792c2e46a35b92872f8f9d6299750e3ad"
     },
     {
       "bytes": 3698,
@@ -562,10 +562,10 @@
     "clebsch_rigidity",
     "clebsch_rigidity_companion"
   ],
-  "paper_registry_sha256": "e3e739fd4bca142a8c245291c1d30125fa468718cc8351c23c2b2fc3c452e84e",
+  "paper_registry_sha256": "0f703cd3ebc2cce20cc63b62429557a98c57e4e77ccec4738e668d4f0066b550",
   "release_output_policy": "legacy-unspecified",
   "repository": "clebsch-rigidity",
-  "repository_map_sha256": "c0542d39c9b7459acafaf90873f9f15956351a8dba3e6e52149c0dddd571c39b",
+  "repository_map_sha256": "b58ac61c524b0f923124defdf01266eb9de73b50c8df8500e886e53fbfa37dfc",
   "schema_version": 1,
-  "source_commit": "2e97d448dd1f8e0846359d64c3b8e4050637cd81"
+  "source_commit": "f989b3d6f9c9386062832ed3604e5914f67ea621"
 }
