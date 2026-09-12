@@ -1,6 +1,7 @@
 # Export provenance
 
-- Source snapshot commit: `bc2aae4ba88d210b39e5d4d7e08e3e21287958bb`
-- Repository identity: `tavisrudd/clebsch-rigidity`
+- Public repository: `https://github.com/tavisrudd/clebsch-rigidity`
+- Exported-content SHA-256: `8e4f69ecd7843d9c8bcb5a8db6373bbc7a773320cbd58de18dd4884d32503e5c`
 - Export method: deterministic, content-addressed source materialization.
-- File hashes and source blob identities are recorded in `export-manifest.json`.
+- File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
+- Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.

@@ -60,6 +60,19 @@ class StatementIdentityTests(unittest.TestCase):
 
 
 class ReleaseRunnerTests(unittest.TestCase):
+    def test_guarded_bridge_keeps_explicit_sources_and_pack(self) -> None:
+        roots = {name: Path('/sources') / name for name in
+                 ('bridge', 'finitegeom', 'certificate')}
+        guard = Path('/host/lean-build-queue.py')
+        pack = Path('/sealed/q11.tar.gz')
+        command = release.bridge_verify_command(guard, roots, pack)
+        self.assertEqual(command[:4], [sys.executable, str(guard), 'verify', str(pack)])
+        self.assertEqual(command[4:], [
+            '--lean-root', str(roots['bridge']),
+            '--finitegeom-source', str(roots['finitegeom']),
+            '--certificate-source', str(roots['certificate']),
+        ])
+
     def test_shell_commands_are_rejected(self) -> None:
         with self.assertRaisesRegex(ValueError, "may not invoke a shell"):
             release.command_argv(["bash", "-lc", "true"], "test")
@@ -213,7 +226,9 @@ class ReleaseRunnerTests(unittest.TestCase):
                     ".lake/build/lib/lean/TavisRuddFiniteGeom/Certificates/Q11.trace",
                     '(cd "$certificate_root" && lake unpack "$certificate_pack")',
                     "sha256sum --check --status",
-                    "lake env lean TavisRuddFiniteGeom/Papers/ClebschRigidity/CertificateCompatibility.lean",
+                    '"$finitegeom_root" "$certificate_root" TavisRuddFiniteGeom/Papers/ClebschRigidity/CertificateCompatibility.lean',
+                    'subprocess.run(["lean", sys.argv[3]])',
+                    '("TARGET_MANIFEST.json", "MANIFEST.json")',
                 )
             )
             (bridge / "flake.nix").write_text(safe_flake, encoding="utf-8")
@@ -443,7 +458,7 @@ class ReleaseRunnerTests(unittest.TestCase):
             manuscript.EXPECTED_PAGES,
             {
                 "clebsch_rigidity.tex": 29,
-                "clebsch_rigidity_computational_companion.tex": 13,
+                "clebsch_rigidity_computational_companion.tex": 14,
             },
         )
 
