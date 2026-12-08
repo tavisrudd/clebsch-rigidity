@@ -1,6 +1,6 @@
 # Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21652792-blue.svg)](https://doi.org/10.5281/zenodo.21652792)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21652792-blue.svg)](https://doi.org/10.5281/zenodo.21652792) · Originally published 2026-07-28 ([10.5281/zenodo.21652793](https://doi.org/10.5281/zenodo.21652793))
 
 **Clebsch portfolio:** part of the five-paper *Clebsch: Rigidity from Sparse
 Shadows* series. Related companions include *Exact Transversal Logical Groups
@@ -79,3 +79,13 @@ nix run .#verify -- \
 This verifies sealed certificate evidence and hashes without rebuilding the
 q11 certificate. See `verification/README.md` for the trust boundary and the
 separate `nix run .#regenerate` command used after intentional source changes.
+
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted throughout
+with proof exploration, literature research, symbolic and finite computation,
+code and formal-proof development, verification, and manuscript drafting and
+revision. The author checked the resulting arguments, computations, code, and
+cited sources, reviewed and edited all AI-assisted material, and assumes
+responsibility for all content.
