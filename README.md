@@ -22,26 +22,6 @@ uncovered locus is a nonsingular conic satisfies
 2*k* − 3 ≤ *q* ≤ (*k*(*k* − 1) + 3)/3, reducing each fixed-*k* existence
 problem to finitely many fields.
 
-## Clebsch portfolio
-
-Part of the five-paper *Clebsch: Rigidity from Sparse Shadows* series (Paper I).
-The progression is expository: this paper is logically independent of the other
-portfolio papers.
-
-1. **I (this paper):** *Reconstructing the Clebsch Code from Its Deep-Hole
-   Syndrome Locus*
-2. **II:** *Quadratic Trade Rigidity and Cubic Orientation in Conic Matching
-   Quotients*
-3. **III:** *Hitchin's Icosahedral Incidence Double Cover and Operator
-   Realizations of the Clebsch Cubic*
-4. **IV:** *Reconstructing PG(2, 13), its conic, and polarity from the minimum
-   words of a binary conic code*
-5. **V:** Culminating recognition and marked-round-trip paper
-
-Related companions include *Exact Transversal Logical Groups of Quantum
-MDS–CSS Codes* and *Balanced Cuts of Conference Matrices: Squared-Spectrum
-Rigidity and Hermitian Holonomy*.
-
 ## Verification and formal companion
 
 The [`verification/`](verification/) directory holds the claim map, trust
@@ -62,8 +42,6 @@ Formal artifacts (exact revisions pinned in
 [`FORMAL_COMPANION.json`](FORMAL_COMPANION.json)):
 
 - **Shared library:** [`finitegeom`](https://github.com/tavisrudd/finitegeom)
-  (Zenodo concept DOI
-  [`10.5281/zenodo.21650878`](https://doi.org/10.5281/zenodo.21650878))
 - **Frozen *q* = 11 certificate:**
   [`finitegeom-clebsch-q11-certificates`](https://github.com/tavisrudd/finitegeom-clebsch-q11-certificates)
 - **Compatibility bridge:**
@@ -96,10 +74,23 @@ nix develop .#manuscript --command \
   python3 verification/check_manuscript_build.py
 ```
 
+## Clebsch: Rigidity from Sparse Shadows
+
+This is Paper I of the six-paper series *Clebsch: Rigidity from Sparse Shadows*. The order is expository: each paper is logically independent of the others.
+
+- **I.** *Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus* (this paper)
+- **II.** [*Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*](https://github.com/tavisrudd/clebsch-factorization)
+- **III.** [*The Clebsch Cubic: Hitchin's Icosahedral Double Cover and Conference-Matrix Rigidity*](https://github.com/tavisrudd/clebsch-passages)
+- **IV.** [*Reconstructing PG(2,13), Its Conic, and Polarity from the Minimum Words of a Binary Conic Code*](https://github.com/tavisrudd/q13-passant-code)
+- **V.** [*Chordal and Conference Cubics: Golden Frame Determinants of the Icosahedral Pencil*](https://github.com/tavisrudd/chordal-conference-reconstruction)
+- **VI.** [*Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil*](https://github.com/tavisrudd/icosahedral-cubic-pencil)
+
+Related unnumbered companions: [*Exact Transversal Logical Groups of Quantum MDS–CSS Codes*](https://github.com/tavisrudd/mds-css-transversal-groups) and [*Balanced Cuts of Conference Matrices: Squared-Spectrum Rigidity and Hermitian Holonomy*](https://github.com/tavisrudd/conference-cut-spectra).
+
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude. Under the author's direction, the systems assisted throughout
+Anthropic Claude. Under the author's direction, the systems assisted
 with proof exploration, literature research, symbolic and finite computation,
 code and formal-proof development, verification, and manuscript drafting and
 revision. The author checked the resulting arguments, computations, code, and

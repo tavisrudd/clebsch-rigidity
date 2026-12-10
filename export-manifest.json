@@ -1,5 +1,5 @@
 {
-  "content_sha256": "a8cf7d1e3595d1fca84885157e185f969bbca5dbeca2a2e657e9bfa508693cee",
+  "content_sha256": "ded5b97949b4eabecc6f91842d5569b7855510858f78f2d11a167935cd73dd21",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "93fc8dfd70c003d305744d94ad7c567e31d9b93d33b107c3b3be6de1f0bf30cd",
+      "sha256": "5c208b5c12cbf521f14d312ea0214f1acb0eddc73835a414b846a423e9c7bd95",
       "source_blob": null
     },
     {
-      "bytes": 5154,
+      "bytes": 5527,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "31b86777e0d0b133546c752cf242b214f6cf98369d893c7fc5911e43325e6c76",
-      "source_blob": "e3b553e901eff703b51bbf1dcf27b7eedb9cbf9e"
+      "sha256": "35a77d2b0140931914b55950f9a16fccfebcd247bcfd5a10de5e159113292d92",
+      "source_blob": "3bb14040d3451226e866f3c4da1a87f093b73f8b"
     },
     {
       "bytes": 34616,
@@ -165,40 +165,40 @@
       "source_blob": "e6ae20cd4ba49c40470f443b73d3756a35c870be"
     },
     {
-      "bytes": 217474,
+      "bytes": 218991,
       "mode": "100644",
       "path": "clebsch_rigidity.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "77b10c5e4c4e33bd636116a8b28ce908d2cdc9e45098b4bf20649b312743da40",
-      "source_blob": "a5e0625b9cfb4d9c09928b23db9ade4d2af1b8d9"
+      "sha256": "a757a7d39b12f8eb1902fff3df64b1ac62b261d9d987205453aeabcc035d426b",
+      "source_blob": "c8d4681a7f145391ae77e630a65954ca73352e4e"
     },
     {
-      "bytes": 103325,
+      "bytes": 104236,
       "mode": "100644",
       "path": "clebsch_rigidity.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "e5c70cf25dbe0d4f54761bef413637494fa08f5489f4d8c54449cd6f4d475b84",
-      "source_blob": "c800bbc42d65ec82e2c6164f55fc9db2a3655d6b"
+      "sha256": "277d9fd63089223806c69ceb1de0f16540ba75ddf581662555640a3aefd1ed6d",
+      "source_blob": "7d5ebc92139a96b939c7d585a5e860d47493cd93"
     },
     {
-      "bytes": 139704,
+      "bytes": 139699,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "885acdc175a5db8aad31b5704f651193089f4fa26e0974886c533ae00a031495",
-      "source_blob": "bde8bb1851e5b30dfbd66a2bf10f18d29170e484"
+      "sha256": "a0e7e1a5ae080a23b3b3b0ce40801c134814f90e146ddb706e8a6bafef427c0e",
+      "source_blob": "69bb700cc97f4b8105c63bd35949673e2a630b62"
     },
     {
-      "bytes": 46003,
+      "bytes": 45992,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "9a37ad77460f6036cf930bb0e64e0afba5590c96dc6660b58a204df31973fe63",
-      "source_blob": "323eb1e8d968cb999511a4247eefc2f4d1619c9c"
+      "sha256": "ccdea410e9d66febf6bc3afbcafda1ab2792633547be3ba7c6853c0d4c64f354",
+      "source_blob": "6044ad4a4345a896459be1017cd57ac560960b45"
     },
     {
       "bytes": 567,
