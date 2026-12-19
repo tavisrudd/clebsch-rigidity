@@ -1,5 +1,5 @@
 {
-  "content_sha256": "6729516176c0d907ccade0ca876b3a13e4746d62e32a792483eacbc725ae50f2",
+  "content_sha256": "20e4064948c42cc7fd8b4d8de642f00aeb89e7bc422d7fc1d4361fcc8ba43eec",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "eacf4219e072e9ab55a9088c8bc4a99be8547a91c7e5642a92c12852c6d98c32",
+      "sha256": "787d6047ef4cf1d81205a15c558a0afda4f2b34e31b130118ae8b416f827208a",
       "source_blob": null
     },
     {
@@ -173,40 +173,40 @@
       "source_blob": "e6ae20cd4ba49c40470f443b73d3756a35c870be"
     },
     {
-      "bytes": 222895,
+      "bytes": 223155,
       "mode": "100644",
       "path": "clebsch_rigidity.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "5612c72dd41ad9fd6c05997951b83ad7b0df070b9eb66fc4f93bae9ecc5ca532",
-      "source_blob": "393fe541b661948660b62dc5db579ec812b68f54"
+      "sha256": "bad9cd364ed6264bd9d247ab7f1143159014074b261e54b01ec9cc23a17b8cd4",
+      "source_blob": "c0f37ea425d2e7c02d338725a65a6f753c2171c7"
     },
     {
-      "bytes": 104493,
+      "bytes": 104626,
       "mode": "100644",
       "path": "clebsch_rigidity.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "98856dcc21e827c5eab485762da7970a65b1eb32c37b778e24f6d714a6b6bd84",
-      "source_blob": "1c865bec76fba39479a9803be64ab43728bc7008"
+      "sha256": "36bfd548082093462a4b24ed4d547fb5ec666d718cc2d381272872d67e7712bf",
+      "source_blob": "3db4a823efe348a270fea94361f60208e8b82574"
     },
     {
-      "bytes": 139699,
+      "bytes": 139709,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "a0e7e1a5ae080a23b3b3b0ce40801c134814f90e146ddb706e8a6bafef427c0e",
-      "source_blob": "69bb700cc97f4b8105c63bd35949673e2a630b62"
+      "sha256": "94d87fd709d7b9396e0748d2fddf909d78b72ab0b7eaffab722963a1267d9713",
+      "source_blob": "d92bd3f57482f628afb4a7082d02ac4faf9f3dd3"
     },
     {
-      "bytes": 45992,
+      "bytes": 46002,
       "mode": "100644",
       "path": "clebsch_rigidity_computational_companion.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "ccdea410e9d66febf6bc3afbcafda1ab2792633547be3ba7c6853c0d4c64f354",
-      "source_blob": "6044ad4a4345a896459be1017cd57ac560960b45"
+      "sha256": "35f26d1f449fb0db74341198704e4ebf6f738688c365cf527671cd88405ee191",
+      "source_blob": "6b069180944f9a341e320548b46e35a7288331aa"
     },
     {
       "bytes": 567,
@@ -457,8 +457,8 @@
       "path": "verification/statement_identity.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "e9dd8aedd41c20fc0a58577d7b5908386db6caed955978bc0e2e13010adfc779",
-      "source_blob": "da2883b187b651c203313b9072d92d050252c85e"
+      "sha256": "36919af6a2e11053b6eb9938f707f3f95d3794354fdb6cad46d2070c5389cce3",
+      "source_blob": "7b2da9b0c51a93626232a0f23e5cfb4ea772dd60"
     },
     {
       "bytes": 1118749,
@@ -520,8 +520,8 @@
       "path": "verification/trust_manifest.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "30bc263e22dffaee4c8c8d9eed2c5d3131a3a638427f0e5a18b8a0142429e708",
-      "source_blob": "dddc438900811bd15b171fe7ce1fc7660d82b595"
+      "sha256": "d454e3f72586b9248ab66ad26936536e8353e25cc334f9570763bf650c1d762f",
+      "source_blob": "14b9abd0c5e085d6884b4a48b125558c9cd08cf1"
     },
     {
       "bytes": 3121,
@@ -529,8 +529,8 @@
       "path": "verification/verify-release-output.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "3a7b1a46e32a5302938d156f60c87a13a06f79b2b017cb1c8316b5ed19533a3c",
-      "source_blob": "238dad94f12b4dfc0f6c96e43ec41f205d0aff2e"
+      "sha256": "07d97883b0c51aea688bf45c1adeeb618e6bbc4c8fb1854c0a5d7f1dd1b72bd2",
+      "source_blob": "2dacca7dc3135f42e50d5c945f62e57f499f70df"
     },
     {
       "bytes": 9018,
