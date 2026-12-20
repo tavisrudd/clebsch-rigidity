@@ -2467,7 +2467,7 @@
     "output": {
       "path": "verification/verify-release-output.json",
       "repository": "paper",
-      "sha256": "6285eb73393f702df51f16a8524a294c337526c9801d2777f9800a3e3ec7d911"
+      "sha256": "e811ab0d57383ea36787bb50e2b42f968000415d4b438f3bbe6028cca7434da6"
     },
     "verification_tools": [
       {
