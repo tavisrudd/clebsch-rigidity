@@ -31,6 +31,7 @@
 \newcommand{\cU}{\mathcal{U}}
 \newcommand{\A}{A_5}
 
+\input{reader-annotations}
 \title{Reconstructing the Clebsch Code\\
 from Its Deep-Hole Syndrome Locus}
 \author{Tavis Rudd}
@@ -147,7 +148,7 @@ degenerate);
 conic;
 \item $A$ is $\mathrm{PGL}(3,11)$-equivalent to the Clebsch hexagon.
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{lem:six-arc-line-bound, lem:chord-defect}\ReaderCites{Dye1991}\ReaderPlate{2}\ReaderInteractive{holes}
 
 More precisely, for a fixed nonsingular conic $\cC$ the six-arcs satisfying
 $\cU(A)=\cC(\F_{11})$ form one orbit under
@@ -246,7 +247,7 @@ The invariant construction in the following definition explains its
 symmetry.
 
 \begin{definition}[Clebsch hexagon]
-\label{def:hexagon}
+\label{def:hexagon}\uses{prop:clebsch-normal-form}
 Following Dye, a \emph{Clebsch hexagon} over a field is a six-arc with
 exactly ten nonvertex triple-chord concurrence points, called its
 \emph{Brianchon points}.
@@ -259,7 +260,7 @@ points~\cite[\S\S29--32]{Edge1956}.  The two descriptions agree over
 $\F_{11}$: by Proposition~\ref{prop:clebsch-normal-form} the six-arcs with
 ten Brianchon points form a single $\mathrm{PGL}_3(11)$-orbit, which
 therefore contains the constructed arc.
-\end{definition}
+\end{definition}\ReaderCites{Edge1956}\ReaderPlate{3}\ReaderInteractive{triples}
 
 For a nonsingular conic over an odd field, an \emph{external point} lies on
 two tangents and an \emph{internal point} on none; an \emph{exterior}, or
@@ -331,7 +332,7 @@ takes values of norm $-5$ on the six vertices and of norm $-9$ on the ten
 Brianchon points: the vertices lie off the associated conic exactly when
 $\operatorname{char}K\ne5$, and the Brianchon points lie off it exactly when
 $\operatorname{char}K\ne3$.
-\end{proposition}
+\end{proposition}\ReaderCites{Dye1991}
 
 \begin{proof}
 Chords through an off-vertex concurrence are pairwise disjoint, so a
@@ -399,7 +400,7 @@ $6\varphi-9$, and $3\varphi$, each of norm $-9$.  A value vanishes exactly
 when its norm does, which gives the two characteristic conditions.
 \end{proof}
 
-\begin{remark}[Attribution]
+\begin{remark}[Attribution]\label{rem:attribution}\uses{prop:clebsch-normal-form}
 Proposition~\ref{prop:clebsch-normal-form} reproves classical statements.
 Dye introduces the golden parameter $j$ with $j^2=j+1$ as a root of the
 discriminant-five quadratic and fixes a canonical hexagon with vertices
@@ -416,7 +417,7 @@ presentation: the triple-perspective normalization forces the factorization
 $(x-1)(x^2-x-1)=0$ rather than Dye's
 $(\lambda\mu\nu)^2-4\lambda\mu\nu-1=0$, and every verification above is an
 identity over $\mathbf Z[\varphi]$ rather than a case analysis over $K$.
-\end{remark}
+\end{remark}\ReaderCites{Dye1991}
 
 At $q=11$ the conic of $S$ has twelve points and is $\cC$ in the displayed
 coordinates.  That identification is order-specific: the concurrence count
@@ -451,7 +452,7 @@ and write $m=\binom{k}{2}$. Then
  \qquad k\le5\Longrightarrow t(A)=0.
 \end{aligned}
 \]
-\end{theorem}
+\end{theorem}\ReaderPlate{3}\ReaderInteractive{triples}
 
 \begin{proof}
 At a point off $A$, concurrent chords have pairwise disjoint endpoint
@@ -493,7 +494,7 @@ and therefore
 \]
 The value ten occurs exactly for the partition $5+1$, in which case the
 five non-concurrent matchings form a one-factorization.
-\end{proposition}
+\end{proposition}\ReaderCites{Dye1991}
 
 \begin{proof}
 Chords through a point off $A$ have pairwise disjoint endpoint pairs, so at
@@ -552,7 +553,7 @@ partitions $6$ and $4+2$, which would give $15$ and $7$, are exactly the
 ones excluded.  The value ten arises only from $5+1$.
 \end{proof}
 
-\begin{remark}[What is classical here]
+\begin{remark}[What is classical here]\label{rem:classical}
 The bound $c(A)\le10$, its quadrangle mechanism, and the one-factorization
 structure at equality are Dye's \cite[\S2.2 and the proof of Theorem~1,
 pp.~274--275]{Dye1991}.  The transitivity step is the classical
@@ -569,7 +570,7 @@ The census of the computational companion corroborates the spectrum at
 $q=11$: across its fifteen projective classes of six-arcs the count
 $c(A)=22-|\cU(A)|$ realizes each of the seven predicted values and none of
 the excluded ones~\cite{RuddComputational2026}.
-\end{remark}
+\end{remark}\ReaderCites{Dye1991, RuddComputational2026}
 
 \section{The rigidity theorem}
 \label{sec:rigidity}
@@ -603,7 +604,7 @@ proof because the three possible line positions are then handled together.
 \label{lem:six-arc-line-bound}
 Let $A$ be a six-arc in $\PG(2,q)$, where $q$ is odd. Every line contains at
 most $q-5$ points of $\cU(A)$.
-\end{lemma}
+\end{lemma}\ReaderCites{MendelsohnRosa1985}
 
 \begin{proof}
 A chord contains no point of $\cU(A)$. If a non-chord line $\ell$ contains
@@ -673,7 +674,7 @@ Dye's stabilizer theorem identifies the stabilizer with $A_5$.
 Fix a nonsingular conic $\cC\subset\PG(2,11)$.  The six-arcs $A$ with
 $\cU(A)=\cC(\F_{11})$ form a single orbit under
 $\operatorname{Stab}_{\mathrm{PGL}(3,11)}(\cC)$.
-\end{corollary}
+\end{corollary}\uses{thm:rigidity}
 
 \begin{proof}
 By Theorem~\ref{thm:rigidity} any two such arcs are related by a
@@ -690,19 +691,19 @@ representatives after the projectivity, then absorb their nonzero scalar
 factors into coordinate scalings.  Thus Theorem~\ref{thm:rigidity} also
 proves the coding formulation in the abstract.
 
-\begin{remark}[Why this rigidity is not in the extension-locus literature]
+\begin{remark}[Why this rigidity is not in the extension-locus literature]\label{rem:extension}
 The set $\cU(A)$ is the classical extension locus, studied for sufficiently
 large arcs through Segre's tangent-envelope method; see Ball and
 Lavrauw~\cite[Thms.~39--41]{BallLavrauw2019}. Those results require
 arc-size hypotheses far from the six-point regime and do not record the
 conic rigidity detected here.
-\end{remark}
+\end{remark}\ReaderCites{BallLavrauw2019}
 
 The same counting argument gives a uniform field window once the uncovered
 locus fills a conic.
 
 \begin{theorem}[Conic-filling window and six-arcs]
-\label{cor:conic-filling-window}
+\label{cor:conic-filling-window}\uses{prop:concurrence-spectrum}
 If $|\cU(A)|=q+1$, then
 \[
  t(A)=q^2-mq+m+3\binom{k}{4}-k,\qquad
@@ -725,7 +726,7 @@ to $c(A)\in\{0,1,2,3,4,6,10\}$. For the displayed Clebsch hexagon, Dye's ten
 Brianchon points give $c(A)=10$; its fifteen chords have $45$ disjoint
 pairs, cover $115$ of the $127$ off-arc points, and leave exactly twelve
 uncovered.
-\end{theorem}
+\end{theorem}\uses{lem:chord-defect}\ReaderCites{Hirschfeld1998, BBS2010, Dye1991}
 
 \begin{proof}
 The first formula is Theorem~\ref{lem:chord-defect} rearranged, and its
@@ -762,7 +763,7 @@ $n_1+n_2+n_3=115$.
 \end{proof}
 
 \begin{remark}[The spectrum alone almost fixes the order]
-\label{rem:spectrum-field-restriction}
+\label{rem:spectrum-field-restriction}\uses{prop:concurrence-spectrum}
 For $k=6$ the two constraints combine.  If $\cU(A)$ is a nonsingular conic,
 then $q$ is odd and $c(A)=(q-6)(q-9)$ must lie in
 $\{0,1,2,3,4,6,10\}$ by Proposition~\ref{prop:concurrence-spectrum}: the
@@ -773,16 +774,16 @@ the conic-complement bound, and the window's lower bound $q\ge2k-3=9$
 removes $q=5$.  Only $q=9$ then has to be excluded, which the computational
 companion does with a Sylvester-graph clique
 bound~\cite{RuddComputational2026}.
-\end{remark}
+\end{remark}\ReaderCites{RuddComputational2026}
 
-\begin{remark}[Sharpness of the window]
+\begin{remark}[Sharpness of the window]\label{rem:sharpness}
 Both bounds are attained. A projective four-frame over $\F_5$ has a
 conic-filling uncovered locus and satisfies
 $q=2k-3=(k(k-1)+3)/3$. The Clebsch six-arc over $\F_{11}$ attains the
 upper bound. We do not know an infinite family attaining either bound; the
 computational companion~\cite{RuddComputational2026} shows that, through
 $k=8$, these are the only conic-filling examples.
-\end{remark}
+\end{remark}\ReaderCites{RuddComputational2026}
 
 \section{The Clebsch family across fields}
 \label{sec:clebsch-family}
@@ -812,7 +813,7 @@ $\cC(\F_q)\subseteq\cU(K)$ and
 In particular, among Clebsch hexagons in this congruence class, the
 associated conic is the complete projective deep-hole syndrome locus if and
 only if $q=11$.
-\end{proposition}
+\end{proposition}\uses{lem:chord-defect}\ReaderCites{Dye1991}
 
 \begin{proof}
 Dye defines a Clebsch hexagon by the occurrence of exactly ten Brianchon
@@ -837,7 +838,7 @@ Dye's Theorem~1, and the inclusion above is then an equality because both
 sets have twelve points.
 \end{proof}
 
-\begin{remark}[Three Clebsch-family regimes]
+\begin{remark}[Three Clebsch-family regimes]\label{rem:regimes}\uses{def:hexagon, prop:clebsch-family-uncovered}
 The polynomial $q^2-14q+45=(q-5)(q-9)$ vanishes exactly at $q=5,9$.
 The root $q=5$ lies in characteristic five, where the
 associated-conic construction of Definition~\ref{def:hexagon} is
@@ -857,7 +858,7 @@ Proposition~\ref{prop:clebsch-family-uncovered} gives
 Thus $120=(19-4)(19-11)$ additional points escape all fifteen secants, and
 $\cU(A)$ lies on no conic. The configuration persists; exact conic filling
 is what the factorization isolates at $q=11$.
-\end{remark}
+\end{remark}\ReaderCites{Dye1991}
 
 \section{The code and its projective syndrome locus}
 \label{sec:code}
@@ -907,7 +908,7 @@ The covering radius of $C$ is three, and
 \[
  \cU(A)=\mathcal D_{\mathrm{proj}}(C)=\cC(\F_{11}).
 \]
-\end{proposition}
+\end{proposition}\uses{cor:conic-filling-window}\ReaderPlate{2}\ReaderInteractive{holes}
 
 \begin{proof}
 Theorem~\ref{cor:conic-filling-window} gives $|\cU(A)|=12$.
@@ -926,7 +927,7 @@ syndromes, hence $120$ deep-hole cosets. Each such coset has
 $\binom{6}{3}=20$ minimum-weight leaders, for $2400$ leaders in all, and
 contains $|C|=11^3=1331$ received words. Consequently $C$ has
 $120\cdot1331=159720$ received-word deep holes.
-\end{corollary}
+\end{corollary}\uses{prop:deep-holes-conic}\ReaderCites{DMP2021}
 
 \begin{proof}
 Immediate from Proposition~\ref{prop:deep-holes-conic}, the leader-count
@@ -953,9 +954,10 @@ lengths
 The first four are respectively $A$, the ten Brianchon points,
 $\cC(\F_{11})$, and the fifteen vertices of the five self-polar triangles.
 In particular, $\cC(\F_{11})$ is the unique twelve-point $G$-orbit.
-\end{proposition}
+\end{proposition}\ReaderCites{Dye1991}
 
 \begin{proof}
+\ReaderScope{par:projectivity-generators}{normalized projectivity generators}%
 Dye's polarity and stabilizer theorems identify $G$ with the ternary
 icosahedral representation preserving $\cC$, and his Corollary~1 makes it
 transitive on the six vertices, ten Brianchon points, and fifteen triangle
@@ -975,6 +977,7 @@ On the six vertices they induce
 A breadth-first word ledger in $s,t$ recovers all sixty distinct support
 permutations; its longest word has length twelve.  Thus $s,t$ generate the
 displayed order-sixty action.
+\ReaderScopeEnd %
 
 In the normalization by first nonzero coordinate, the seven orbit seeds and
 their certified sizes are
@@ -1044,7 +1047,7 @@ translations $v\mapsto v+c$ for $c\in C$. Then
 \]
 and $\Gamma$ is transitive on all $159720$ received-word deep holes. The
 stabilizer of each such word is cyclic of order five.
-\end{proposition}
+\end{proposition}\uses{prop:deep-holes-conic, cor:named-variety}
 
 \begin{proof}
 The projective stabilizer $A_5$ is transitive on the twelve points of
@@ -1110,7 +1113,7 @@ For a distance-two syndrome the number of nearest codewords is the secant
 index of its direction. Every distance-three syndrome has exactly one
 leader on each of the
 twenty three-element coordinate supports.
-\end{proposition}
+\end{proposition}\uses{prop:deep-holes-conic}\ReaderCites{DMP2021,Dye1991}\ReaderPlate{1}\ReaderInteractive{decode}
 
 \begin{proof}
 The DMP dictionary identifies weight-one directions with the six columns,
@@ -1255,7 +1258,7 @@ are $A_5$-equivariant bijections. They identify the ten Brianchon points
 with the ten complementary support pairs. Under this identification,
 Petersen adjacency is disjointness of the corresponding two-element
 subsets of $\mathcal T$.
-\end{proposition}
+\end{proposition}\ReaderCites{Edge1956, Dye1991}
 
 \begin{proof}
 The opposite-vertex matching is disjoint from $T$ and $T'$ and contains
@@ -1282,7 +1285,7 @@ exactly the ten Brianchon points.  At each such direction the three error
 supports are pairwise disjoint and hence form a perfect matching of the six
 coordinates.  The ten matchings thereby recovered are precisely the ten
 perfect matchings outside the five matchings in $\mathcal T$.
-\end{corollary}
+\end{corollary}\uses{prop:brianchon-support, prop:decoding-oracle}\ReaderPlate{3}\ReaderInteractive{triples}
 
 \begin{proof}
 The three weight-two representations of a secant-index-three direction use
@@ -1292,7 +1295,7 @@ their chords with exactly the ten matchings outside $\mathcal T$.
 \end{proof}
 
 \begin{proposition}[Invariant support bipartition]
-\label{prop:invariant-support-bipartition}
+\label{prop:invariant-support-bipartition}\uses{prop:brianchon-support}
 Only the bipartition is intrinsic: neither part has a canonical sign. The
 twenty three-element coordinate supports split into two complementary
 $A_5$-orbits $\mathcal O_+$ and $\mathcal O_-$ of size ten. For every
@@ -1308,7 +1311,7 @@ elements are not automorphisms of the displayed code. By
 Proposition~\ref{prop:brianchon-support}, the ten complementary support
 pairs are canonically identified both with the two-subsets of the five
 self-polar triangles and with the ten Brianchon points.
-\end{proposition}
+\end{proposition}\uses{prop:brianchon-support}\ReaderPlate{9}\ReaderInteractive{signs}
 
 \begin{proof}
 The degree-six action of $A_5$ on the twenty three-subsets has two
@@ -1318,6 +1321,7 @@ its full $S_5$ normalizer. The alternating-cycle construction of
 Figure~\ref{fig:synthematic-petersen} is therefore equivariant, and the
 outside normalizer coset exchanges the two support orbits. Fix a
 concrete finite witness by
+\ReaderScope{par:normalizer-generators}{the normalizer permutations}%
 \[
 \begin{array}{c|c|c|c}
  &\text{permutation of }\{0,\ldots,5\}
@@ -1330,6 +1334,7 @@ r&(2\ 4\ 3\ 5)&(T_1\ T_3\ T_2\ T_4)&\text{exchanges them}.
 \end{array}
 \tag{\(*\)}\label{tab:normalizer-actions}
 \]
+\ReaderScopeEnd %
 Applying these permutations to the five displayed matchings verifies the
 middle column directly; applying them to the twenty three-subsets verifies
 the last. The first two generators
@@ -1443,10 +1448,10 @@ group $S_6$ permutes them transitively with point stabilizer of order
 sixty, and negation acts on them without fixed points, so the six unordered
 pairs $\{[B],[-B]\}$ carry a transitive $S_6$-action with point stabilizer
 of order $120$.
-\end{theorem}
+\end{theorem}\uses{prop:invariant-support-bipartition, prop:a5-point-orbits, prop:deep-holes-conic}\ReaderPlate{9}\ReaderInteractive{signs}
 
 \begin{corollary}[Nodes, symmetry, and integral commutant]
-\label{cor:conference-cubic-geometry}
+\label{cor:conference-cubic-geometry}\uses{thm:conference-two-graphs}
 The cubic also recovers the unlabelled axis carrier: in
 \[
  \mathbf P(\mathbf Q^6/\mathbf Q\mathbf1)
@@ -1465,7 +1470,7 @@ Consequently the continuation algebra and its integral commutant are
  \operatorname{End}_{\mathbf Z A_5}(L^-)=
  \mathbf Z[B]\cong\mathbf Z[\sqrt5].
 \]
-\end{corollary}
+\end{corollary}\uses{prop:invariant-support-bipartition}
 
 \begin{proof}[Proof of Theorem~\ref{thm:conference-two-graphs} and
 Corollary~\ref{cor:conference-cubic-geometry}]
@@ -1480,11 +1485,13 @@ The degree-six action has point stabilizer $D_5$.  Its two orbits on
 three-subsets have size ten, are exchanged by complementation, and produce
 a nonzero signed cubic determined up to its overall sign.
 
+\ReaderScope{par:sylow-generator}{the coset action of the Sylow subgroup}%
 Antipodal exchange carries one five-suborbit of $\Omega$ to the other, so
 $A'=AR$. Both orbitals are self-paired. Indeed, in the coset model
 $\Omega=A_5/H$ with $H=\langle r\rangle$, $r=(12345)$, the two nontrivial
 double cosets have representatives $a=(345)$ and $b=(23)(45)$; they are
 inverse-stable because $r^2ar^2=a^{-1}$ and $b=b^{-1}$.
+\ReaderScopeEnd %
 
 The stabilizer $H$ of a point acts regularly on the other five axes. Each
 five-suborbit is an $H$-orbit, so its projection to those axes is an
@@ -1719,6 +1726,7 @@ q_4={}&-y_1y_2+y_1y_3+y_1y_5+y_2y_3-y_2y_5-y_3y_5,\\
 q_5={}& y_1y_2-y_1y_3+y_1y_4+y_2y_3-y_2y_4-y_3y_4.
 \end{aligned}
 \]
+\ReaderScope{par:singular-chart}{the affine charts for the singular locus}%
 Stratify projective
 four-space by the largest nonzero coordinate: in chart $r$, set $y_r=1$
 and $y_{r+1}=\cdots=y_5=0$. With lexicographic order, the reduced
@@ -1734,6 +1742,7 @@ r&\text{reduced basis in }\mathbf Q[y_1,\ldots,y_{r-1}]\\
 5&y_1-y_4,\ y_2-y_4,\ y_3-y_4,\ y_4(y_4-1).
 \end{array}
 \]
+\ReaderScopeEnd %
 The first four charts give the first four coordinate classes; the last
 gives the fifth coordinate class and the all-ones class. In the translation
 quotient these are exactly the six centered axis classes
@@ -1817,7 +1826,7 @@ $a\in\mathbf Z$, while any off-diagonal unit forces $b\in\mathbf Z$.
 This proves the integral commutant statement.
 \end{proof}
 
-\begin{remark}[The conductor at two]
+\begin{remark}[The conductor at two]\label{rem:conductor}
 The order $\mathbf Z[\sqrt5]$ has conductor two in
 $\mathbf Z[(1+\sqrt5)/2]$.  The distinction between the two conference signs
 already disappears without normalizing: modulo $2$, all $c_{ijk}$ become $1$,
@@ -1830,7 +1839,7 @@ $B-I$ has rank one and square zero.  This is precisely the degeneration
 No ambient characteristic-zero geometry is used here.
 \end{remark}
 
-\section{Conclusion}
+\section{Conclusion}\label{sec:rigidity-10}
 
 For every fixed arc size, the partial-cover bound limits the field orders
 that can admit conic filling.  Together with the universal defect identity
@@ -1863,53 +1872,7 @@ the remaining cubic term.  In particular, decoder support data recover a
 nontrivial integral endomorphism order, not only a projective configuration.
 
 \clearpage
-\section*{Clebsch: Rigidity from Sparse Shadows}
-
-\begin{center}
-\begin{tabular}{@{}r@{\hskip 1.4em}l@{}}
-{\scriptsize I}   & \href{https://github.com/tavisrudd/clebsch-rigidity}{\textbf{From deep holes, a form arises;}}\\
-{\scriptsize II}  & \href{https://github.com/tavisrudd/clebsch-factorization}{beneath it, paired chords turn true;}\\
-{\scriptsize III} & \href{https://github.com/tavisrudd/clebsch-passages}{through paired veils, the two sheets exchange;}\\
-{\scriptsize IV}  & \href{https://github.com/tavisrudd/q13-passant-code}{from bare, whispered words, a plane rises;}\\
-{\scriptsize V}   & \href{https://github.com/tavisrudd/chordal-conference-reconstruction}{beneath one form, two shadows, a hidden twist between;}\\
-{\scriptsize VI}  & \href{https://github.com/tavisrudd/icosahedral-cubic-pencil}{in one line of forms, every shadow comes to rest.}
-\end{tabular}
-\end{center}
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm,
-  paper/.style={draw,rounded corners=1.5pt,fill=black!2,align=center,
-    font=\footnotesize,text width=30mm,inner sep=2.5pt,minimum height=9mm},
-  active/.style={paper,very thick,fill=black!12},
-  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt},
-  spoke/.style={font=\scriptsize,text=black!80,fill=white,inner sep=1pt,align=center}]
-\node[carrier] (c) at (0,0) {six points\\\(\Omega\), \(A_5\)};
-\node[active] (p1) at (90:3.6) {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
-\node[paper] (p2) at (30:4.0) {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
-\node[paper] (p3) at (-30:4.0) {\textbf{III}\\Hitchin cover\\conference cubic};
-\node[paper] (p4) at (-90:3.6) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
-\node[paper] (p5) at (-150:4.0) {\textbf{V}\\chordal and\\conference cubics};
-\node[paper] (p6) at (150:4.0) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
-\draw[black!55] (c)--node[spoke]{\(z=0\)}(p1);
-\draw[black!55] (c)--node[spoke]{Klein mod \(11\)}(p2);
-\draw[black!55] (c)--node[spoke]{\(z=0\)}(p3);
-\draw[black!55,dashed] (c)--node[spoke]{sign torsor\\vs.\ \(\F_8\)}(p4);
-\draw[black!55] (c)--node[spoke]{\(z=5\)}(p5);
-\draw[black!55] (c)--node[spoke]{all \(z\); Fermat,\\Klein at CM}(p6);
-\end{tikzpicture}
-\caption{Programme map. The six papers around their common carrier, the six
-points of \(\mathbb{P}^1(\F_5)\) with the action of \(A_5\); this paper is shaded.
-Each spoke names the member of the pencil of \(A_5\)-invariant cubic threefolds
-that the paper meets, by its coordinate \(z\) on the modular curve \(X_0(3)\)
-that parametrizes the pencil: \(z=0\) is the conference cubic, \(z=5\) the
-chordal pair, and the Fermat and Klein cubics lie at complex-multiplication
-points. Paper~II meets Klein's member through its reduction modulo a prime
-above \(11\). The dashed spoke marks Paper~IV, an independent branch: only the sign
-torsor and Paper~IV's \(\F_8\) Frobenius-orbit marking are compared. The
-diagram records shared objects, not proof dependencies.}
-\label{fig:programme-map}
-\end{figure}
+\input{clebsch-series-coda}
 
 The six papers are logically independent; the map records thematic
 relations, not proof dependencies.

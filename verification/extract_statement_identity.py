@@ -21,7 +21,7 @@ ENVIRONMENTS = ("theorem", "proposition", "lemma", "corollary")
 BEGIN_RE = re.compile(
     r"^\\begin\{(" + "|".join(ENVIRONMENTS) + r")\}(?:\[(.*)\])?\s*$"
 )
-LABEL_RE = re.compile(r"^\s*\\label\{([^}]+)\}\s*$")
+LABEL_RE = re.compile(r"^\s*\\label\{([^}]+)\}(?:\\uses\{[^}]*\})?\s*$")
 
 ROW_LABELS = {
     11: "prop:a5-point-orbits",
@@ -111,8 +111,11 @@ def extract_environments(source: Path) -> list[Statement]:
             continue
 
         active_lines.append(line)
-        if line.rstrip("\n") != rf"\end{{{active_environment}}}":
+        closing = rf"\end{{{active_environment}}}"
+        if not line.startswith(closing):
             continue
+        # Reader links after the closing delimiter are outside the statement.
+        active_lines[-1] = closing + "\n"
         labels = [
             match.group(1)
             for statement_line in active_lines

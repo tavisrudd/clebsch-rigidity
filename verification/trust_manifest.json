@@ -109,7 +109,7 @@
         }
       ],
       "id": "rigidity-headline",
-      "paper_location": "source line 85",
+      "paper_location": "source line 86",
       "route": "mixed",
       "row": 2,
       "source": {
@@ -234,7 +234,7 @@
         }
       ],
       "id": "prop-a5-point-orbits",
-      "paper_location": "source line 946",
+      "paper_location": "source line 947",
       "route": "mixed",
       "row": 11,
       "source": {
@@ -330,7 +330,7 @@
         }
       ],
       "id": "prop-deep-holes-conic",
-      "paper_location": "source line 904",
+      "paper_location": "source line 905",
       "route": "mixed",
       "row": 12,
       "source": {
@@ -346,7 +346,7 @@
         "Hirschfeld 1998, the plane arc/covering-radius dictionary"
       ],
       "id": "cor-named-variety",
-      "paper_location": "source line 921",
+      "paper_location": "source line 922",
       "route": "conceptual-cited-inputs",
       "row": 13,
       "source": {
@@ -394,7 +394,7 @@
         }
       ],
       "id": "prop-deep-hole-orbit",
-      "paper_location": "source line 1037",
+      "paper_location": "source line 1040",
       "route": "mixed",
       "row": 14,
       "source": {
@@ -529,7 +529,7 @@
         }
       ],
       "id": "prop-decoding-oracle",
-      "paper_location": "source line 1092",
+      "paper_location": "source line 1095",
       "route": "mixed",
       "row": 15,
       "source": {
@@ -576,7 +576,7 @@
         }
       ],
       "id": "lem-six-arc-line-bound",
-      "paper_location": "source line 602",
+      "paper_location": "source line 603",
       "route": "mixed",
       "row": 16,
       "source": {
@@ -669,7 +669,7 @@
         }
       ],
       "id": "thm-rigidity+cor-conic-stabilizer-orbit",
-      "paper_location": "source line 140",
+      "paper_location": "source line 141",
       "route": "mixed",
       "row": 17,
       "source": {
@@ -885,7 +885,7 @@
         "Dye 1991, Section 2.2 and Theorem 1(ii), page 275, and Theorem 3, page 278"
       ],
       "id": "prop-brianchon-support",
-      "paper_location": "source line 1228",
+      "paper_location": "source line 1231",
       "route": "conceptual-cited-inputs",
       "row": 21,
       "source": {
@@ -974,7 +974,7 @@
         }
       ],
       "id": "cor-decoder-brianchon",
-      "paper_location": "source line 1278",
+      "paper_location": "source line 1281",
       "route": "mixed",
       "row": 22,
       "source": {
@@ -1242,13 +1242,13 @@
         }
       ],
       "id": "prop-invariant-support-bipartition+thm-conference-two-graphs+cor-conference-cubic-geometry",
-      "paper_location": "source line 1294",
+      "paper_location": "source line 1297",
       "route": "mixed",
       "row": 23,
       "source": {
         "id": "prop:invariant-support-bipartition+thm:conference-two-graphs+cor:conference-cubic-geometry",
         "kind": "theorem-environment",
-        "sha256": "60a333e74b8905fb7942f199c29039b933ce139b23225726e46d3b41b8e7c91d"
+        "sha256": "58b8198ea5bd88e6388bdcc80a3c0c7aebf60109e8d547f2dc92bdfab71f3465"
       },
       "trust_boundary": "The support bipartition and intrinsic orientation theorem have complete human proofs. The exact replay checks every finite identity independently. Lean kernel-checks the eight-step orientation spine, including the unconditional rational and integral commutant equalities from the explicit two-generator system."
     },
@@ -1370,7 +1370,7 @@
       "source": {
         "id": "lem:chord-defect+prop:concurrence-spectrum+cor:conic-filling-window+lem:q9-polarity",
         "kind": "theorem-environment",
-        "sha256": "a232a350d24bdf85b845d3041f5bfd5c01f9673a962aa127b354ac395c352dd2"
+        "sha256": "785648fa92321b2a9f9272ac2f89cc8a77627da99642d2cb0addbd50082186f8"
       },
       "trust_boundary": "The manuscript proves the universal chord-defect identity, the odd-order concurrence spectrum, the quadratic barrier, the even-order oval obstruction, and the passant window, and applies the cited partial-cover theorem; Lean checks the six-arc specialization and an explicit Sylvester distance-two clique certificate."
     },
@@ -1535,7 +1535,7 @@
         }
       ],
       "id": "prop-clebsch-normal-form+prop-clebsch-family-uncovered",
-      "paper_location": "source line 307",
+      "paper_location": "source line 308",
       "route": "mixed",
       "row": 26,
       "source": {
@@ -2056,9 +2056,9 @@
   "manuscript_pdf": {
     "path": "clebsch_rigidity.pdf",
     "repository": "paper",
-    "sha256": "2fb5d1f02ae009eb89ee1da032c2a40d79de375f247627ddec30fa3a633f1bfd"
+    "sha256": "bed11edf8ffc23e0d59ba38e3f144e382ebed00396bea9d71cd478282a6c7b6e"
   },
-  "manuscript_sha256": "7c360dac84f2588a8f34294287fb545bae0a3ce2d7614e6787d5bd9508cee32b",
+  "manuscript_sha256": "ada84851864aaf8d71092ab64489f986b6742c7fbaeedbf9eeefb0bfbed8c868",
   "public_documents": [
     {
       "path": "verification/README.md",
@@ -2093,7 +2093,7 @@
   "statement_identity": {
     "path": "verification/statement_identity.json",
     "repository": "paper",
-    "sha256": "aeca5f377f8032b888971843df51a9432610dc8b04c64ec852ce6a72146b99ad"
+    "sha256": "7c0dee688eb9e978873e7a4838cd267c590cce283847bc57567801155e0822df"
   },
   "verify_all": {
     "checker_output_certificate": {
@@ -2473,7 +2473,7 @@
       {
         "path": "verification/extract_statement_identity.py",
         "repository": "paper",
-        "sha256": "3443cd56d9947c4b0300e55320989cd3017bc8a731acc007b0e6fce6950c77a4"
+        "sha256": "700f5e309ecbcaa05a161312eed6a08bf343f9b8b6c877c01dc63e0d0bfb70c1"
       },
       {
         "path": "verification/build_trust_manifest.py",
@@ -2493,7 +2493,7 @@
       {
         "path": "verification/check_manuscript_build.py",
         "repository": "paper",
-        "sha256": "3172845ebbd771cde21fa318a933e86b0280d248a451a6b2803037124aa8c8d1"
+        "sha256": "e9796f878d103bdf3b13d6eb446a4be4a550162221b632edd344872260f6a8fc"
       },
       {
         "path": "verification/verify_computational_companion.py",

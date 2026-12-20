@@ -55,6 +55,8 @@ def deterministic_environment() -> dict[str, str]:
 def build_pdf(source: Path, build_root: Path, expected_pages: int) -> bytes:
     """Build one manuscript from a clean directory and return its PDF bytes."""
     shutil.copy2(source, build_root / source.name)
+    shutil.copy2(source.parent / "clebsch-series-coda.tex", build_root / "clebsch-series-coda.tex")
+    shutil.copy2(source.parent / "reader-annotations.tex", build_root / "reader-annotations.tex")
     completed = subprocess.run(
         [
             "latexmk",
